@@ -159,7 +159,7 @@ python main.py
 
 ## Author
 
-**Kumaraswamy**
+**K Kumaraswamy**
 
 GitHub: [kumaraswamy5364](https://github.com/kumaraswamy5364)
 
