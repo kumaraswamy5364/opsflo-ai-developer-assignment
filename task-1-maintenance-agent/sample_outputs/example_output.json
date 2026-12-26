@@ -1,0 +1,7 @@
+{
+  "complaint": "The motor is overheating and there is a burning smell.",
+  "category": "Electrical",
+  "priority": "High",
+  "explanation": "The burning smell and overheating indicate a potentially serious equipment hazard.",
+  "id": 1
+}
